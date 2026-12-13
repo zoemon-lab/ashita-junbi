@@ -1,0 +1,27 @@
+{
+  "name": "アシタノジュンビ｜前の晩の持ち物チェック",
+  "short_name": "アシタノジュンビ",
+  "description": "時間割（月〜金）と、教科ごとの持ち物（数学→教科書・ワーク・コンパス…）、毎日の持ち物（筆箱・水筒・ハンカチ…）、曜日の持ち物（月曜：体操服、金曜：上ばきを持ち帰る）を登録。前の晩に「明日」を開くと、明日の時間割と持ち物リストができ、タップ",
+  "id": "/ashita-junbi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
